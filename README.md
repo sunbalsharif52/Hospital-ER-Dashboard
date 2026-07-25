@@ -4,9 +4,11 @@ An end-to-end data analytics and interactive dashboard project designed to analy
 
 ---
 
-## 📸 Dashboard Preview
+## 📸 Dashboard Overview
 
-![Hospital Emergency Room Dashboard](dashboard_screenshot.png)
+<p align="center">
+  <img src="dashboard_screenshot.png" alt="Hospital ER Dashboard" width="100%">
+</p>
 
 ---
 

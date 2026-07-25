@@ -6,7 +6,8 @@ An end-to-end data analytics and dynamic dashboard project designed to analyze H
 
 ## 📸 Dashboard Overview
 
-![Hospital ER Dashboard](dashboard_screenshot.png)
+![Hospital ER Dashboard]<img width="668" height="323" alt="Dashboard_1" src="https://github.com/user-attachments/assets/1b0c94c7-7457-4881-a32b-6432cf9ddf02" />
+
 
 ---
 

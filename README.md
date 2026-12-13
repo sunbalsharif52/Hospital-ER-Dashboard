@@ -31,9 +31,9 @@ Developed using Microsoft Excel, Power Query, Power Pivot, and Data Analysis Exp
 
 ## Dashboard Preview
 
-![Hospital ER Dashboard](YOUR_EXISTING_IMAGE_URL)
+![Hospital ER Dashboard]
+<img width="668" height="323" alt="Dashboard_1" src="https://github.com/user-attachments/assets/769d6543-ad91-47a5-bb8d-ffe44dbd1c49" />
 
-[Download the Interactive Excel Dashboard](dashboard_worksheet.xlsx)
 
 The dashboard provides a consolidated view of emergency room
 operations through interactive charts, key performance indicators,

@@ -262,20 +262,24 @@ These recommendations represent potential analytical applications rather than cl
 
 ## Repository Structure
 
+## Repository Structure
+
 ```text
 hospital-ER-dashboard/
+├── README.md
 ├── Raw_ER_Patient_Data.csv
 ├── dashboard_worksheet.xlsx
-└── README.md
+└── hospital_er_dashboard.png
 ```
 
 ### File Description
 
 | File | Description |
 |---|---|
-| `Raw_ER_Patient_Data.csv` | Raw emergency room patient dataset |
-| `dashboard_worksheet.xlsx` | Excel data model, analytical calculations, visualizations, and interactive dashboard |
 | `README.md` | Project documentation and analytical overview |
+| `Raw_ER_Patient_Data.csv` | Raw emergency room patient dataset |
+| `dashboard_worksheet.xlsx` | Excel data model, DAX calculations, and interactive dashboard |
+| `hospital_er_dashboard.png` | Executive dashboard preview image |
 
 ## Getting Started
 

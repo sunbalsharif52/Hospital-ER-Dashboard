@@ -29,9 +29,15 @@ Developed using Microsoft Excel, Power Query, Power Pivot, and Data Analysis Exp
 
 ## Dashboard Preview
 
-[View and Download the Hospital ER Dashboard](dashboard_worksheet.xlsx)
+## Dashboard Preview
 
-The dashboard provides a consolidated view of emergency room operations through interactive charts, key performance indicators, slicers, and trend visualizations.
+![Hospital ER Dashboard](YOUR_EXISTING_IMAGE_URL)
+
+[Download the Interactive Excel Dashboard](dashboard_worksheet.xlsx)
+
+The dashboard provides a consolidated view of emergency room
+operations through interactive charts, key performance indicators,
+dynamic slicers, and trend visualizations.
 
 ## Dataset Description
 
